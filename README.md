@@ -4,6 +4,9 @@ English | [中文](README.zh.md)
 
 Ultracode session mode for DeepSeek Harness (DSH). The plugin adds a three-position control to the composer: `off`, `high`, and `ultra`.
 
+> [!NOTE]
+> I now use the agent teams that DSH ships with instead of the workflow orchestration built on ultracode, so maintenance of this project may slow down. The implementation is simple, so feel free to fork the project or reimplement a better one.
+
 ## Features
 
 - `off` injects nothing, and the session keeps running as DSH ships it. The turn after a level is turned off carries one notice instead.

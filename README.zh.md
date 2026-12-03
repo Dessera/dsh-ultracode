@@ -4,6 +4,9 @@
 
 DeepSeek Harness（DSH）的 ultracode 会话模式。插件在输入框（composer）中加入一个三档控件，分别是 `off`、`high` 与 `ultra`。
 
+> [!NOTE]
+> 我改用 DSH 自带的 agent teams，不再使用基于 ultracode 的工作流编排，因此该项目的维护可能会变得缓慢。该项目的实现非常简单，请随意 fork 该项目，或重新实现一个更好的版本。
+
 ## 功能
 
 - `off` 不注入任何内容，会话按 DSH 原本的方式运行。从已开启的档位切回 `off` 之后，该回合会改为携带一段关闭通知。
